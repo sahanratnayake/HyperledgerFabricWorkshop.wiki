@@ -3,10 +3,14 @@
 ***
 ## Follow these step by step to proceed with the workshop 
 
-1. [ Hyperledger Fabric Setup ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-1---Hyperledger-Fabric-Setup)
+### 1. [ Hyperledger Fabric Setup ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-1---Hyperledger-Fabric-Setup)
+In this section you will learn how to deploy Hyperledger Fabric blockchain network into a Ubuntu machine
 
-2. [ Developing Chaincodes ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-2---Developing-Chaincodes)
+### 2. [ Developing Chaincodes ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-2---Developing-Chaincodes)
+In this section you will learn how to develop chaincodes/smart contracts using NodeJS
 
-3. [ Developing a RestAPI ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-3---Developing-a-RestAPI)
+### 3. [ Developing a RestAPI ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-3---Developing-a-RestAPI)
+In this section you will learn how to develop a RestAPI using NodeJS and Express to query/invoke with blockchain
 
-4. [ Developing WebApp ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-4---Developing-WebApp)
+### 4. [ Developing WebApp ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-4---Developing-WebApp)
+In this section you will learn how to develop a WebApp to communicate with blockchain via RestAPI developed
