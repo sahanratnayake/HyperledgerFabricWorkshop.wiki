@@ -55,4 +55,4 @@ const identity = X509WalletMixin.createIdentity('Org1MSP', enrollment.certificat
 await wallet.import('admin', identity);
 console.log('Successfully enrolled admin user "admin" and imported it into the wallet');
 ```
-
+### Run the function 
