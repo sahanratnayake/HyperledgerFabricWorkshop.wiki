@@ -9,7 +9,7 @@ In this section you will learn how to deploy Hyperledger Fabric blockchain netwo
 ### 2. [ Developing Chaincodes ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-2---Developing-Chaincodes)
 In this section you will learn how to develop chaincodes/smart contracts using NodeJS
 
-### 3. [ Developing a RestAPI ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-3---Developing-a-RestAPI)
+### 3. [ Developing a RestAPI ](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-3.1---Developing-a-RestAPI---Creating-Connection-profile)
 In this section you will learn how to develop a RestAPI using NodeJS and Express to query/invoke with blockchain
 
 ### 4. [ Developing WebApp ](https://github.com/sahanratnayake/in5BlockchainWorkshopByBLOCKSupplAI/wiki/Section-4---Developing-WebApp)
