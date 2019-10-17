@@ -1,4 +1,4 @@
-# Welcome to the in5 Blockchain Workshop By BLOCKSupplAI
+# Welcome to the Hyperledger Fabric Blockchain Workshop By BLOCKSupplAI
 
 ***
 ## Follow these step by step to proceed with the workshop 
