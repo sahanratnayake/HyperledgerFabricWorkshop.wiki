@@ -1,0 +1,55 @@
+Now that you've developed all functions needed for the API,
+# Let's develop the API
+## Router
+#### Import all chaincode functions
+```
+const queryBlockchain = require('./query');
+const invokeBlockchain = require('./invoke');
+```
+
+#### Create Router
+```
+const router = express.Router();
+```
+
+#### Routes without id
+Call the function according to it's operation
+```
+router.route('/')
+    .get(getAllCars)
+    .post(createCar);    
+```
+#### Routes with id 
+```
+router.route('/:id')
+    .get(getCar)
+    .patch(changeOwner);
+```
+#### Export router
+```
+module.exports = router;
+```
+
+## API
+#### Import dependencies
+```
+const express = require('express');
+const carRouter = require('./carRoutes');
+```
+#### Define server
+```
+const portNum =  8000;
+const app = express();
+app.use(express.json())
+```
+#### Mounting router as middlewear for the tours requests
+```
+app.use('/api/cars', carRouter);
+```
+#### Creating server
+```
+app.listen(portNum, '127.0.0.1', () => {
+    console.log(`App running on port ${portNum}......`);
+
+});
+```
