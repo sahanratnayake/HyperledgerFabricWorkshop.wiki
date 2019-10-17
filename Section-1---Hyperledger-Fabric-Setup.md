@@ -50,3 +50,9 @@ source ~/.profile
 export GOPATH=$HOME/go
 export PATH=$PATH:$GOPATH/bin
 ```
+
+### Once you are ready, and in the directory into which you will install the Fabric Samples and binaries, go ahead and execute the command to pull down the binaries and images. 
+```
+curl -sSL http://bit.ly/2ysbOFE | bash -s
+```
+
