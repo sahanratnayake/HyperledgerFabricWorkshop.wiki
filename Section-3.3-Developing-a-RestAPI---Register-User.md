@@ -9,7 +9,7 @@ const path = require('path');
 
 #### Import connection-profile
 ```
-const ccpPath = path.resolve(__dirname, '..', '..', 'first-network', 'connection-org1.json');
+const ccpPath = path.resolve(__dirname, 'connection-org1.json');
 ```
 
 Create function with  try-catch
