@@ -19,7 +19,7 @@ router.route('/')
     .get(getAllCars)
     .post(createCar);    
 ```
-#### Routes with id 
+#### Routes with id (optional)
 ```
 router.route('/:id')
     .get(getCar)
