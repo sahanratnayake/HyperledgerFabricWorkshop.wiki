@@ -79,11 +79,3 @@ crypto-config/peerOrganizations/org1.example.com/ca/ca.org1.example.com-cert.pem
     }
 }
 
-```
-## Alternative to copying content of certificate
-Copy crypto-config folder into project directory and change "pem" to "path"
-```
-"tlsCACerts":{
-     "path":"crypto-config/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/msp/tlscacerts/tlsca.org1.example.com-cert.pem"
-}
-```
