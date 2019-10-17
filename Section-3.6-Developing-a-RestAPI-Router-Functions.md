@@ -1,4 +1,4 @@
-Since you've developed all functions of chaincode, let's now use them to develop functions to handle API calls
+Since you've developed all functions to handle chaincode functions, let's now use them to develop functions to handle API calls
 
 ### CAR ROUTE HANDLERS
 #### Function 1 - Get all cars
