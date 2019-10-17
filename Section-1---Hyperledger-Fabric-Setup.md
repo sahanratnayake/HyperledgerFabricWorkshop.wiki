@@ -2,6 +2,7 @@
 ## Setting up Hyperledger Fabric in Ubuntu
 ###  Run these commands to install pre-requisites of Hyperledger Fabric
 ```
+sudo apt-get install curl
 curl -O https://hyperledger.github.io/composer/v0.19/prereqs-ubuntu.sh
 chmod u+x prereqs-ubuntu.sh
 ./prereqs-ubuntu.sh
