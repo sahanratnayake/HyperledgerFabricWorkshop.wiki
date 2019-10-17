@@ -16,7 +16,8 @@ crypto-config/peerOrganizations/org1.example.com/ca/ca.org1.example.com-cert.pem
 ```
 
 
-### Make sure to use "\n" instead of next line when pasting the certificate
+#### Copy paste content of .pem file accordingly. Make sure to use "\n" instead of next line when pasting the certificate
+### Connection Profile
 ```
 {
     "name": "first-network-org1",
