@@ -4,10 +4,9 @@
 ## Step 2. Inside myChaincode, create another folder lib
 ## Step 3. Create a javascript file 
 
-# Chaincode Class
+### Chaincode Class
 
-```
-/*
+`/*
  * SPDX-License-Identifier: Apache-2.0
  */
 
@@ -20,8 +19,7 @@ class FabCar extends Contract {
 }
 
 module.exports = FabCar;
-
-````
+`
 
 # Test
 
