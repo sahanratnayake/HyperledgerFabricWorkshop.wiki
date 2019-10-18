@@ -1,4 +1,10 @@
 Since you've developed all functions to handle chaincode functions, let's now use them to develop functions to handle API calls
+#### Import all chaincode functions
+```
+const queryBlockchain = require('./query');
+const invokeBlockchain = require('./invoke');
+```
+
 
 ### CAR ROUTE HANDLERS
 #### Function 1 - Get all cars
