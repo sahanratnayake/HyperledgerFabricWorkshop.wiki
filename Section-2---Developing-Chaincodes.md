@@ -1,5 +1,3 @@
-# Let's develop chaincodes
-
 ## Step 1. Create the main folder called myChaincode
 ***
 
