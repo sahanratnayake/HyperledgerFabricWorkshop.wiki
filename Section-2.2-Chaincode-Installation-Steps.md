@@ -33,9 +33,7 @@ peer chaincode query -n myChaincode -c '{"Args":["queryAllCars"]}' -C mychannel
 ```
 
 ## Environment Variables
-```
-export CHANNEL_NAME=mychannel
-```
+
 ### Org1
 #### Setting environment variables for Peer 0 of Org1
 ```
