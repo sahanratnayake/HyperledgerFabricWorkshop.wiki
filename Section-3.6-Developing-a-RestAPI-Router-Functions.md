@@ -9,7 +9,6 @@ function getAllCars(req, res) {
         res.status(200).json(
             {   //Correct way of sending replies
                 status: 'success',
-                result: cars.length,
                 data: {
                     cars
                 }
