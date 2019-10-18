@@ -1,10 +1,9 @@
 Now that you've developed all functions needed for the API,
 # Let's develop the API
 ## Router
-#### Import all chaincode functions
+#### Import controller functions
 ```
-const queryBlockchain = require('./query');
-const invokeBlockchain = require('./invoke');
+const queryBlockchain = require('./carController');
 ```
 
 #### Create Router
