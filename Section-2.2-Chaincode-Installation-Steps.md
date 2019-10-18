@@ -27,7 +27,7 @@ peer chaincode invoke -o orderer.example.com:7050 --tls true --cafile /opt/gopat
 
 #### Query Chaincode
 ```
-peer chaincode query -n myChaincode -c '{"Args":["queryCar", "CAR01"]}' -C mychannel
+peer chaincode query -n myChaincode -c '{"Args":["queryCar", "CAR0"]}' -C mychannel
 
 peer chaincode query -n myChaincode -c '{"Args":["queryAllCars"]}' -C mychannel
 ```
