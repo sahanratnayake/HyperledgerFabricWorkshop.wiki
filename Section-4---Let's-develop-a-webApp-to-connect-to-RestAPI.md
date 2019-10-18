@@ -1,6 +1,3 @@
-# Let's develop a webApp to connect to RestAPI
-
-
 ### Functions to retrieve data from blockchain via API
 #### Function to get all cars
 ```
