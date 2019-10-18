@@ -13,4 +13,4 @@ In this section you will learn how to develop chaincodes/smart contracts using N
 In this section you will learn how to develop a RestAPI using NodeJS and Express to query/invoke with blockchain
 
 ### 4. [ Connecting WebApp to Blockchain ](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-4---Connecting-WebApp-to-Blockchain)
-In this section you will learn how to develop a WebApp to communicate with blockchain via RestAPI developed
+In this section you will learn how to connect a WebApp to communicate with blockchain via RestAPI developed
