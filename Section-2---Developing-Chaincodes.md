@@ -256,39 +256,3 @@ module.exports.contracts = [ FabCar ];
 }
 
 ```
-
-***
-## Chaincode Deployment
-***
-
-### Enter the container
-```
-docker exec -it cli bash
-```
-
-### Install chaincode
-```
-peer chaincode install -n myChaincode -p /opt/gopath/src/github.com/chaincode/myChaincode/ -v 0.1 -l node
-```
-
-### Instantiate chaincode [But only once!]
-```
-peer chaincode instantiate -o orderer.example.com:7050 -C mychannel -n myChaincode -l node -v 0.1 -c '{"Args":[]}' -P "AND('Org1MSP.member','Org2MSP.member')" --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem --peerAddresses peer0.org1.example.com:7051 --tlsRootCertFiles /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
-```
-
-### Invoke Chaincode
-```
-peer chaincode invoke -o orderer.example.com:7050 --tls true --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C mychannel -n myChaincode --peerAddresses peer0.org1.example.com:7051 --tlsRootCertFiles /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt --peerAddresses peer0.org2.example.com:9051 --tlsRootCertFiles /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org2.example.com/peers/peer0.org2.example.com/tls/ca.crt -c '{"Args":["createCar", "CAR0", "Lamborghini", "Aventador S", "Gregio Silverstone", "Ibrahim"]}'
-```
-
-### Query chaincode
-```
-peer chaincode query -n myChaincode -c '{"Args":["queryCar", "CAR0"]}' -C mychannel
-
-peer chaincode query -n myChaincode -c '{"Args":["queryAllCars"]}' -C mychannel
-```
-
-### Upgrade chaincode
-```
-peer chaincode upgrade -o orderer.example.com:7050 -C mychannel -n myChaincode -l node -v 0.2 -c '{"Args":[]}' -P "AND('Org1MSP.member','Org2MSP.member')" --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem --peerAddresses peer0.org1.example.com:7051 --tlsRootCertFiles /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
-```
