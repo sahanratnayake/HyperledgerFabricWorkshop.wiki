@@ -1,5 +1,10 @@
 # Let's now install chaincode you developed
 
+### Enter the container
+```
+docker exec -it cli bash
+```
+
 #### Install Chaincode
 ```
 peer chaincode install -n myChaincode -v 1.0 -p /opt/gopath/src/github.com/chaincode/myChaincode/ -l node
