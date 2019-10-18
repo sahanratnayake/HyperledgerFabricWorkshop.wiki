@@ -268,7 +268,7 @@ docker exec -it cli bash
 peer chaincode install -n fabcar -p /opt/gopath/src/github.com/chaincode/fabcar/ -v 0.1 -l node
 ```
 
-### Instantiate chaincode
+### Instantiate chaincode [But only once!]
 ```
 peer chaincode instantiate -o orderer.example.com:7050 -C mychannel -n fabcar -l node -v 0.1 -c '{"Args":[]}' -P "AND('Org1MSP.member','Org2MSP.member')" --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem --peerAddresses peer0.org1.example.com:7051 --tlsRootCertFiles /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
 ```
