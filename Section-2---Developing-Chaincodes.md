@@ -185,7 +185,9 @@ module.exports = FabCar;
 ```
 ***
 
-## In the root directory, create another javascript file called index.js
+## Root directory
+
+### index.js
 ```
 /*
  * SPDX-License-Identifier: Apache-2.0
@@ -199,9 +201,8 @@ const FabCar = require('./lib/fabcar');
 module.exports.FabCar = FabCar;
 module.exports.contracts = [ FabCar ];
 ```
-***
 
-## Create a package.json file
+## package.json
 ```
 {
     "name": "fabcar",
