@@ -11,7 +11,6 @@ const invokeBlockchain = require('./invoke');
 ```
 function getAllCars(req, res) {
     queryBlockchain('queryAllCars').then(cars => {
-        console.log(cars);
         res.status(200).json(
             {   //Correct way of sending replies
                 status: 'success',
