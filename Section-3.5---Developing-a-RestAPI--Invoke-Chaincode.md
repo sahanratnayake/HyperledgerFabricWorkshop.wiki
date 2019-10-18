@@ -53,4 +53,4 @@ await contract.submitTransaction('chaincodeFunction', 'arg1', 'arg2', 'arg3');
 ```
 await gateway.disconnect();
 ```
-## Congratulations! Now you have developed all functions required to communicate with blockchain peers. Now test them out.
+### Congratulations! Now you have developed all functions required to communicate with blockchain peers. Now test them out.
