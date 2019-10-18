@@ -265,7 +265,7 @@ docker exec -it cli bash
 
 ### Install chaincode
 ```
-peer chaincode install -n fabcar -p /opt/gopath/src/github.com/chaincode/fabcar/javascript/ -v 0.1 -l node
+peer chaincode install -n fabcar -p /opt/gopath/src/github.com/chaincode/fabcar/ -v 0.1 -l node
 ```
 
 ### Instantiate chaincode
