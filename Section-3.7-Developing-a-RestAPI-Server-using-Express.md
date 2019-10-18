@@ -30,6 +30,12 @@ module.exports = router;
 ```
 
 ## API
+
+#### Install express
+```
+npm install express
+```
+
 #### Import dependencies
 ```
 const express = require('express');
