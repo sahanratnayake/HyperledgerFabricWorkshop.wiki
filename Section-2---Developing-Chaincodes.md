@@ -183,6 +183,9 @@ module.exports = FabCar;
         console.info('============= END : changeCarOwner ===========');
     }
 ```
+
+[for more details on Fabric Shim](https://fabric-shim.github.io/release-1.4/index.html)
+
 ***
 
 ## Root directory
