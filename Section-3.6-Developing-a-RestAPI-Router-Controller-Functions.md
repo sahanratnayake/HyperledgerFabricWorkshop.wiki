@@ -10,13 +10,13 @@ const invokeBlockchain = require('./invoke');
 #### Function 1 - Get all cars
 ```
 function getAllCars(req, res) {
-    queryBlockchain('queryAllCars').then(cars => {
+    queryBlockchain('org1', 'user1', 'mychannel', 'fabcar', 'queryAllCars').then(cars => {
+        console.log(cars);
         res.status(200).json(
             {   //Correct way of sending replies
                 status: 'success',
-                data: {
+                result: cars.length,
                     cars
-                }
             })
     }).catch(err => {
         return res.status(404).json({
@@ -30,7 +30,8 @@ function getAllCars(req, res) {
 ```
 function createCar(req, res) {
         const newCar = Object.assign(req.body); 
-        invokeBlockchain('createCar', 
+        // createCar', 'CAR12', 'Honda', 'Accord', 'Black', 'Tom'
+        invokeBlockchain('org1', 'user1', 'mychannel', 'fabcar', 'createCar', 
                                 newCar.Key, 
                                 newCar.make,
                                 newCar.model,
