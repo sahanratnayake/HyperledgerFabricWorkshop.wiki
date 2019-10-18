@@ -53,4 +53,5 @@ console.log(`Transaction has been evaluated, result is: ${result.toString()}`);
 ```
 const result = await contract.evaluateTransaction('chaincodeFunction',...args);
 console.log(`Transaction has been evaluated, result is: ${result.toString()}`);
+return result.toString()
 ```
