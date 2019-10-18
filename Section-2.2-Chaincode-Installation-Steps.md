@@ -6,6 +6,7 @@ docker exec -it cli bash
 ```
 
 #### Install Chaincode
+##### Make sure you install in each peer of each Org
 ```
 peer chaincode install -n myChaincode -v 1.0 -p /opt/gopath/src/github.com/chaincode/myChaincode/ -l node
 ```
