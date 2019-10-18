@@ -1,4 +1,4 @@
-# Let's Connect webApp blockchain via RestAPI
+# Let's Connect webApp to blockchain via RestAPI
 
 
 ### Functions to retrieve data from blockchain via API
