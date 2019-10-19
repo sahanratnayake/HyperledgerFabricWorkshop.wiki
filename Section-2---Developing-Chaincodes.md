@@ -1,4 +1,4 @@
-## Step 1. Create the main folder called myChaincode
+## Step 1. Create the main folder called theChaincode
 ***
 
 ### Step 2. Inside myChaincode, create another folder lib
