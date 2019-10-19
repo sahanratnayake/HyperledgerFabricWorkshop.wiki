@@ -1,7 +1,7 @@
 ## Step 1. Create the main folder called theChaincode
 ***
 
-### Step 2. Inside myChaincode, create another folder lib
+### Step 2. Inside theChaincode, create another folder lib
 ***
 
 #### Step 3. Inside Lib, Create a javascript file 
