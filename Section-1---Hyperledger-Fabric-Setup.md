@@ -7,6 +7,8 @@ curl -O https://hyperledger.github.io/composer/v0.19/prereqs-ubuntu.sh
 chmod u+x prereqs-ubuntu.sh
 ./prereqs-ubuntu.sh
 ```
+## !!!!!! LOG OUT FROM THE ACCOUNT AND LOG BACK IN !!!!!!
+
 ### Run the following to install go
 ```
 sudo add-apt-repository ppa:longsleep/golang-backports
