@@ -27,7 +27,7 @@ class FabCar extends Contract {
 
 module.exports = FabCar;
 ```
-#### Add the following functions in the contract class
+### Add the following functions in the contract class
 #### Function 1: initLedger
 This function is used to initialize data into blockchain.
 ```
