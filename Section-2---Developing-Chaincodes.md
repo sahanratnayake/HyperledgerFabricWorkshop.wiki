@@ -189,7 +189,7 @@ This function is used to initialize data into blockchain.
 
 ***
 
-## Root directory - main folder
+## In the toot directory - main folder (theChaincode) 
 
 #### Create new javascript file - index.js
 ```
