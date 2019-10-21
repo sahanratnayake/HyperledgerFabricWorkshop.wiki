@@ -34,7 +34,7 @@ export PATH=$PATH:$GOPATH/bin
 curl -sSL http://bit.ly/2ysbOFE | bash -s
 ```
 
-## After all steps above are successfully executed, Create network using first-network scripts
+## After all steps above are successfully executed, build the network using first-network scripts
 ```
 cd ./first-network
 ./byfn.sh up -a -n -s couchdb
