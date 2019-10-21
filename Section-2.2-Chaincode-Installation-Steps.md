@@ -4,7 +4,7 @@
 ```
 docker exec -it cli bash
 ```
-# !!!!! SET ENVIRONMENTAL VARIABLES ACCORDING TO PEER AS EXPLAINED LATER IN SECTION !!!!!
+## !!!!! SET ENVIRONMENTAL VARIABLES ACCORDING TO PEER YOU WANT TO CONTACT AS EXPLAINED LATER IN SECTION !!!!!
 #### Install Chaincode
 ##### Make sure you install in each peer of each Org
 ```
