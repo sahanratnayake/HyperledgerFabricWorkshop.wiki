@@ -1,6 +1,6 @@
 ## Make sure the newly created folder is in the fabric-samples chaincode directory.
 ```
-Fabric-samples/chaincodes
+Fabric-samples/chaincode
 ```
 
 ### Step 1. Create the main folder called theChaincode
