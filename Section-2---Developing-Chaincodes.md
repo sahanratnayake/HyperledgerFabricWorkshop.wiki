@@ -3,14 +3,11 @@
 Fabric-samples/chaincode
 ```
 
-### Step 1. Create the main folder called theChaincode
-***
+#### Step 1. Create the main folder called theChaincode
 
-### Step 2. Inside theChaincode, create another folder lib
-***
+#### Step 2. Inside theChaincode, create another folder lib
 
 #### Step 3. Inside Lib folder, Create a javascript file which is your chaincode class.
-***
 
 ### Chaincode Class
 
