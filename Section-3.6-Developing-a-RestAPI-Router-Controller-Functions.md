@@ -1,5 +1,5 @@
-Since you've developed all functions to handle chaincode functions, let's now use them to develop functions to handle API calls
-#### Import all chaincode functions
+Since you've developed all functions to handle chaincode functions, let's now use them to develop functions to handle API calls.
+#### Import all chaincode functions that you deployed as modules
 ```
 const queryBlockchain = require('./query');
 const invokeBlockchain = require('./invoke');
