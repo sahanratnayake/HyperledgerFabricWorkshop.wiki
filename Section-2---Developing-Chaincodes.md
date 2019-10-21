@@ -1,10 +1,15 @@
-## Step 1. Create the main folder called theChaincode
+## Make sure the following folder is in the fabric-samples chaincode directory.
+```
+Fabric-samples/chaincodes
+```
+
+### Step 1. Create the main folder called theChaincode
 ***
 
 ### Step 2. Inside theChaincode, create another folder lib
 ***
 
-#### Step 3. Inside Lib, Create a javascript file 
+#### Step 3. Inside Lib folder, Create a javascript file which is your chaincode class.
 ***
 
 ### Chaincode Class
@@ -25,8 +30,9 @@ class FabCar extends Contract {
 
 module.exports = FabCar;
 ```
-
-### Function 1: initLedger
+Add the following functions in the contract class
+#### Function 1: initLedger
+This function is used to initialize data into blockchain.
 ```
     async initLedger(ctx) {
         console.info('============= START : Initialize Ledger ===========');
@@ -102,7 +108,7 @@ module.exports = FabCar;
     }
 ```
 
-### Function 2: createCar
+#### Function 2: createCar
 ```
     async createCar(ctx, carNumber, make, model, color, owner) {
         console.info('============= START : Create Car ===========');
@@ -120,7 +126,7 @@ module.exports = FabCar;
     }
 ```
 
-### Function 3: queryCar
+#### Function 3: queryCar
 ```
     async queryCar(ctx, carNumber) {
         const carAsBytes = await ctx.stub.getState(carNumber); // get the car from chaincode state
@@ -132,7 +138,7 @@ module.exports = FabCar;
     }
 ```
 
-### Function 4: queryAllCars
+#### Function 4: queryAllCars
 ```
     async queryAllCars(ctx) {
         const startKey = 'CAR0';
@@ -167,7 +173,7 @@ module.exports = FabCar;
     }
 ```
 
-### Function 5: changeCarOwner
+#### Function 5: changeCarOwner
 ```
     async changeCarOwner(ctx, carNumber, newOwner) {
         console.info('============= START : changeCarOwner ===========');
@@ -184,13 +190,11 @@ module.exports = FabCar;
     }
 ```
 
-### [for more details on Fabric Shim](https://fabric-shim.github.io/release-1.4/index.html)
-
 ***
 
-## Root directory
+## Root directory - main folder
 
-### index.js
+#### Create new javascript file - index.js
 ```
 /*
  * SPDX-License-Identifier: Apache-2.0
@@ -256,3 +260,4 @@ module.exports.contracts = [ FabCar ];
 }
 
 ```
+### [for more details on Fabric Shim](https://fabric-shim.github.io/release-1.4/index.html)
