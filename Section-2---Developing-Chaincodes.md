@@ -1,4 +1,4 @@
-## Make sure the following folder is in the fabric-samples chaincode directory.
+## Make sure the newly created folder is in the fabric-samples chaincode directory.
 ```
 Fabric-samples/chaincodes
 ```
