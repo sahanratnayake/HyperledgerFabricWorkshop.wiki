@@ -162,5 +162,5 @@ $http({
 </html>
 
 ```
-# Congratulations, you've completed the workshop. Now you have a DApp to handle car registrations.
-# Thank you
+## Congratulations, you've completed the workshop. Now you have a blockchain DApp to handle car registrations.
+## Thank you
