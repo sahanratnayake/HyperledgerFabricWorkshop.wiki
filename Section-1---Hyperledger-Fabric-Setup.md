@@ -42,5 +42,6 @@ curl -sSL http://bit.ly/2ysbOFE | bash -s
 cd ./first-network
 ./byfn.sh up -a -n -s couchdb
 ```
+#### [Read more: Hyperledger First Network](https://hyperledger-fabric.readthedocs.io/en/latest/build_network.html)
 ***
 ##  [Next Section : Developing Chaincodes](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-2.1---Developing-Chaincodes)
