@@ -1,5 +1,7 @@
 # Let's Connect webApp to blockchain via RestAPI
 
+## Simple Car Registration Web App
+![WebApp](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/blob/master/webapp.png?raw=true)
 
 ### Functions to retrieve data from blockchain via API
 #### Function to get all cars
