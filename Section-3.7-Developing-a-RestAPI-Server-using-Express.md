@@ -64,3 +64,6 @@ app.listen(portNum, '127.0.0.1', () => {
 });
 ```
 ## You have successfully developed your own RestAPI
+
+***
+### [Next Section: Connect WebApp to Blockchain](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-4---Connecting-WebApp-to-Blockchain)
