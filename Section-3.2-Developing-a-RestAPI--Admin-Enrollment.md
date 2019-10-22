@@ -59,3 +59,6 @@ await wallet.import('admin', identity);
 console.log('Successfully enrolled admin user "admin" and imported it into the wallet');
 ```
 ### Run the function 
+***
+
+### [Next Module](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-3.3-Developing-a-RestAPI---Register-User)
