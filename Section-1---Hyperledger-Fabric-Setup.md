@@ -1,4 +1,7 @@
 # Let's start building a blockchain network in you machine
+## Network
+![Hyperledger First-Network Topology](https://drive.google.com/file/d/1Mg0_ECuSMmsgdWOtAYDMBwQs0lYlJQpp/view?usp=sharing)
+
 ## Setting up Hyperledger Fabric in Ubuntu
 ###  Run these commands to install pre-requisites of Hyperledger Fabric
 ```
