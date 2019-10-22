@@ -260,4 +260,4 @@ module.exports.contracts = [ FabCar ];
 ***
 ### [for more details on Fabric Shim](https://fabric-shim.github.io/release-1.4/index.html)
 ***
-#  [Next Section : Developing Chaincodes](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-2.2---Developing-Chaincodes)
+#  [Next Section : Installing Chaincodes](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-2.2-Chaincode-Installation-Steps)
