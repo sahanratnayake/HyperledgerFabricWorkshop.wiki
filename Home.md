@@ -1,4 +1,5 @@
-# Welcome to the Hyperledger Fabric Blockchain Workshop By BLOCKSupplAI
+# Welcome to the Hyperledger Fabric Blockchain Workshop
+![Outline](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/blob/master/outline.jpg?raw=true)
 
 ***
 ## Follow these step by step to proceed with the workshop 
