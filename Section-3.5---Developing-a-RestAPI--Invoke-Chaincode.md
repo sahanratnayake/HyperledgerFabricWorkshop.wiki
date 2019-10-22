@@ -54,3 +54,5 @@ await contract.submitTransaction('chaincodeFunction', 'arg1', 'arg2', 'arg3');
 await gateway.disconnect();
 ```
 ### Congratulations! Now you have developed all functions required to communicate with blockchain peers. Now test them out.
+***
+### [Next: Develop API using Express](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-3.6-Developing-a-RestAPI-Router-Controller-Functions)
