@@ -55,3 +55,5 @@ const result = await contract.evaluateTransaction('chaincodeFunction',...args);
 console.log(`Transaction has been evaluated, result is: ${result.toString()}`);
 return result.toString()
 ```
+***
+### [Next Module](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-3.5---Developing-a-RestAPI--Invoke-Chaincode)
