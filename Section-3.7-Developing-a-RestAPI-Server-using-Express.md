@@ -1,5 +1,6 @@
 Now that you've developed all functions needed for the API,
 # Let's develop the API
+![App Communication](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/blob/master/AppCommunication.jpg?raw=true)
 ## Router
 #### Import express
 ```
