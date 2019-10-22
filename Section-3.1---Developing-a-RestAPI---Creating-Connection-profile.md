@@ -84,4 +84,6 @@ crypto-config/peerOrganizations/org1.example.com/ca/ca.org1.example.com-cert.pem
         }
     }
 }
-
+```
+***
+## [Next Module](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-3.2-Developing-a-RestAPI--Admin-Enrollment)
