@@ -72,5 +72,5 @@ export CORE_PEER_LOCALMSPID="Org2MSP"
 export CORE_PEER_TLS_ROOTCERT_FILE=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org2.example.com/peers/peer1.org2.example.com/tls/ca.crt
 ```
 
-
+## [Next Section: Developing a RestAPI](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-3.1---Developing-a-RestAPI---Creating-Connection-profile)
 
