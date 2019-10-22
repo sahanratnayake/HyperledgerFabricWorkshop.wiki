@@ -59,3 +59,6 @@ await wallet.import('user1', userIdentity);
 console.log('Successfully registered and enrolled admin user "user1" and imported it into the wallet');
 ```
 ### Run the function 
+
+***
+### [Next Module](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-3.4---Developing-a-RestAPI---Query--Chaincode)
