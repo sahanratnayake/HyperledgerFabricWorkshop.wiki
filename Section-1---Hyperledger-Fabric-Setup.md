@@ -40,8 +40,8 @@ curl -sSL http://bit.ly/2ysbOFE | bash -s
 ## After all steps above are successfully executed, build the network using first-network scripts
 ```
 cd ./first-network
-./byfn.sh up -a -n -s couchdb
+./byfn.sh up -a -n -s couchdb -i 1.4.4
 ```
-#### [Read more: Hyperledger First Network](https://hyperledger-fabric.readthedocs.io/en/latest/build_network.html)
+#### [Read more: Hyperledger First Network](https://hyperledger-fabric.readthedocs.io/en/release-1.4/build_network.html)
 ***
 ##  [Next Section : Developing Chaincodes](https://github.com/sahanratnayake/HyperledgerFabricWorkshop/wiki/Section-2.1---Developing-Chaincodes)
