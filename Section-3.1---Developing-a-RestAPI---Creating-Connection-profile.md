@@ -9,8 +9,11 @@
 Fabric-samples/first-network/connection-org1.json
 ```
 
-### Replace the following according to the directory given
-Open the file in the directory given -> Copy the certificate (Long string) replace '${PEERX_ORGX_CERT}' with the certificate you copied
+### Replace Certificated in connection profile according to the directory given
+1. Open the cert file in the directory given
+2. Copy the certificate (Long string) 
+3. Open the connection profile
+4. Replace '${PEERX_ORGX_CERT}' in connection profile with the certificate you copied
 
 #### ${PEER0_ORG1_CERT}
 ```
