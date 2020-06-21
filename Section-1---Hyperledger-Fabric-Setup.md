@@ -34,13 +34,13 @@ export PATH=$PATH:$GOPATH/bin
 
 ### Once you have installed all the prerequisites, go ahead and execute the following command to pull the binaries and images
 ```
-curl -sSL http://bit.ly/2ysbOFE | bash -s
+curl -sSL http://bit.ly/2ysbOFE | bash -s -- 1.4.7 1.4.7 0.4.20
 ```
 
 ## After all steps above are successfully executed, build the network using first-network scripts
 ```
 cd ./first-network
-./byfn.sh up -a -n -s couchdb -i 1.4.4
+./byfn.sh up -a -n -s couchdb -i 1.4.7
 ```
 #### [Read more: Hyperledger First Network](https://hyperledger-fabric.readthedocs.io/en/release-1.4/build_network.html)
 ***
